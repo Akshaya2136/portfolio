@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshaya Yammadi — Portfolio</title>
+  <meta name="description" content="Akshaya Yammadi — AI/ML Enthusiast & Software Developer. Building real-world solutions with AI and software." />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">AY<span>.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-label fade-in">Hello, I'm</p>
+      <h1 class="hero-name fade-in">Akshaya Yammadi</h1>
+      <div class="hero-typing">
+        <span id="typingText"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-tagline fade-in">Building real-world solutions with AI and software.</p>
+      <div class="hero-buttons fade-in">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container narrow fade-in">
+      <p class="section-label">About</p>
+      <h2 class="section-title">A bit about me</h2>
+      <p class="text">Motivated B.Tech Information Technology student at Sreenidhi Institute of Science and Technology with a strong interest in Artificial Intelligence and Software Development.</p>
+      <p class="text">Skilled in Python, Java, and problem-solving. Experienced in building AI-based applications and exploring machine learning concepts. Passionate about developing real-world technology solutions and continuously improving technical expertise.</p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Java</span>
+        <span class="tag">Machine Learning</span>
+        <span class="tag">Data Analysis</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="text-center fade-in">
+        <p class="section-label">Skills</p>
+        <h2 class="section-title">What I work with</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card fade-in">
+          <div class="skill-icon">&#60;/&#62;</div>
+          <h3>Programming</h3>
+          <div class="skill-tags"><span>Python</span><span>Java</span><span>C</span></div>
+        </div>
+        <div class="skill-card fade-in">
+          <div class="skill-icon">🧠</div>
+          <h3>Machine Learning</h3>
+          <div class="skill-tags"><span>KNN</span><span>SVM</span><span>MLP</span><span>K-Means</span><span>PCA</span></div>
+        </div>
+        <div class="skill-card fade-in">
+          <div class="skill-icon">📊</div>
+          <h3>Data Analysis</h3>
+          <div class="skill-tags"><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>EDA</span></div>
+        </div>
+        <div class="skill-card fade-in">
+          <div class="skill-icon">🔧</div>
+          <h3>Tools</h3>
+          <div class="skill-tags"><span>Git</span><span>GitHub</span><span>Power BI</span><span>MySQL</span><span>JupyterLab</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="text-center fade-in">
+        <p class="section-label">Projects</p>
+        <h2 class="section-title">Things I've built</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <div>
+              <h3>Hand Gesture Controlled Game</h3>
+              <p class="project-subtitle">Subway Surfers</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+          <p class="text">Developed a computer vision system to control Subway Surfers using hand gestures via webcam. Implemented real-time gesture detection mapped to game controls like jump, slide, and movement.</p>
+          <div class="tech-tags"><span>Python</span><span>OpenCV</span><span>NumPy</span></div>
+        </div>
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <div>
+              <h3>Pizza Sales Data Analysis</h3>
+              <p class="project-subtitle">Business Intelligence</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+          <p class="text">Analyzed pizza sales data to identify revenue trends, top-selling products, and customer order patterns. Created interactive Power BI dashboards for actionable business insights.</p>
+          <div class="tech-tags"><span>SQL</span><span>Power BI</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experience">
+    <div class="container narrow">
+      <div class="fade-in">
+        <p class="section-label">Experience</p>
+        <h2 class="section-title">Internships</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <h3>AI/ML Virtual Intern</h3>
+          <p class="timeline-company">Google for Developers</p>
+          <p class="timeline-period">Jul 2025 – Sep 2025</p>
+          <ul>
+            <li>Studied machine learning workflows, supervised learning techniques, model training and evaluation.</li>
+            <li>Gained exposure to real-world AI applications, datasets, and problem-solving approaches.</li>
+          </ul>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <h3>Cloud Virtual Intern</h3>
+          <p class="timeline-company">Amazon Web Services</p>
+          <p class="timeline-period">Oct 2025 – Dec 2025</p>
+          <ul>
+            <li>Studied cloud concepts including compute, storage, networking, and identity management.</li>
+            <li>Learned EC2, S3, IAM, cloud security principles, and infrastructure management.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container narrow text-center fade-in">
+      <p class="section-label">Contact</p>
+      <h2 class="section-title">Let's connect</h2>
+      <p class="text" style="margin-bottom:2.5rem;">Feel free to reach out for collaborations, opportunities, or just to say hello.</p>
+      <div class="contact-links">
+        <a href="mailto:akshayayammadi06@gmail.com" class="contact-link">✉ akshayayammadi06@gmail.com</a>
+        <a href="https://github.com/Akshaya2136" target="_blank" rel="noopener noreferrer" class="contact-link">⌂ GitHub</a>
+        <a href="https://www.linkedin.com/in/akshaya-yammadi" target="_blank" rel="noopener noreferrer" class="contact-link">in LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Akshaya Yammadi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
